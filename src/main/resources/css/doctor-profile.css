@@ -1,0 +1,633 @@
+
+/* =========================================================
+   ROOT
+   ========================================================= */
+
+.profile-root {
+    -fx-background-color: #fff8f8;
+    -fx-font-family: "Arial";
+}
+
+
+/* =========================================================
+   SIDEBAR
+   ========================================================= */
+
+.sidebar {
+    -fx-background-color: #fff3f4;
+    -fx-border-color: #ead5d8;
+    -fx-border-width: 0 1px 0 0;
+}
+
+
+.brand-name {
+    -fx-font-family: "Georgia";
+    -fx-font-size: 23px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #781c31;
+}
+
+
+.portal-text {
+    -fx-font-size: 11px;
+    -fx-text-fill: #7d4c59;
+    -fx-letter-spacing: 1px;
+}
+
+
+.nav-button {
+    -fx-background-color: transparent;
+    -fx-background-radius: 25px;
+
+    -fx-text-fill: #5f2635;
+
+    -fx-font-size: 15px;
+
+    -fx-padding:
+        12px 16px 12px 16px;
+
+    -fx-cursor: hand;
+}
+
+
+.nav-button:hover {
+    -fx-background-color: #f8dfe3;
+}
+
+
+.nav-button-selected {
+    -fx-background-color: #8f263d;
+
+    -fx-text-fill: white;
+
+    -fx-font-weight: bold;
+}
+
+
+.account-card {
+    -fx-background-color: #ffe5e8;
+
+    -fx-background-radius: 18px;
+
+    -fx-margin: 15px;
+}
+
+
+.doctor-avatar {
+    -fx-background-color: #8f263d;
+
+    -fx-background-radius: 50%;
+
+    -fx-text-fill: white;
+
+    -fx-font-weight: bold;
+
+    -fx-padding: 11px;
+}
+
+
+.doctor-name {
+    -fx-font-weight: bold;
+
+    -fx-font-size: 14px;
+
+    -fx-text-fill: #3b1821;
+}
+
+
+.doctor-email {
+    -fx-font-size: 12px;
+
+    -fx-text-fill: #875965;
+}
+
+
+.logout-button {
+    -fx-background-color: transparent;
+
+    -fx-text-fill: #4d202a;
+
+    -fx-font-size: 14px;
+
+    -fx-cursor: hand;
+}
+
+
+/* =========================================================
+   TOP BAR
+   ========================================================= */
+
+.top-bar {
+    -fx-background-color: #fffafa;
+
+    -fx-border-color: #ead5d8;
+
+    -fx-border-width: 0 0 1px 0;
+}
+
+
+.notification-icon {
+    -fx-font-size: 22px;
+
+    -fx-text-fill: #531827;
+
+    -fx-padding: 0 18px 0 0;
+}
+
+
+.top-avatar {
+    -fx-background-color: #ffe0e4;
+
+    -fx-background-radius: 50%;
+
+    -fx-text-fill: #8f263d;
+
+    -fx-padding: 10px;
+
+    -fx-font-size: 12px;
+}
+
+
+/* =========================================================
+   CONTENT
+   ========================================================= */
+
+.content-area {
+    -fx-background-color: #fff8f8;
+}
+
+
+.page-title {
+    -fx-font-family: "Georgia";
+
+    -fx-font-size: 29px;
+
+    -fx-font-weight: bold;
+
+    -fx-text-fill: #501526;
+}
+
+
+.page-subtitle {
+    -fx-font-size: 14px;
+
+    -fx-text-fill: #805764;
+}
+
+
+.profile-warning {
+    -fx-background-color: #fff0dc;
+
+    -fx-border-color: #f3c47d;
+
+    -fx-border-radius: 18px;
+
+    -fx-background-radius: 18px;
+
+    -fx-padding: 14px 18px;
+
+    -fx-text-fill: #693820;
+
+    -fx-font-size: 14px;
+}
+
+
+/* =========================================================
+   CARDS
+   ========================================================= */
+
+.profile-card {
+    -fx-background-color: white;
+
+    -fx-background-radius: 18px;
+
+    -fx-border-color: #ecd9dc;
+
+    -fx-border-radius: 18px;
+
+    -fx-padding: 26px;
+
+    -fx-effect:
+        dropshadow(gaussian,
+            rgba(100, 40, 50, 0.08),
+            12,
+            0.1,
+            0,
+            3);
+}
+
+
+.card-title {
+    -fx-font-family: "Georgia";
+
+    -fx-font-size: 17px;
+
+    -fx-font-weight: bold;
+
+    -fx-text-fill: #5d1729;
+
+    -fx-padding: 0 0 6px 0;
+}
+
+
+.sub-card {
+    -fx-background-color: #fffafa;
+
+    -fx-background-radius: 14px;
+
+    -fx-border-color: #ead5d8;
+
+    -fx-border-radius: 14px;
+
+    -fx-padding: 18px;
+}
+
+
+.sub-card-title {
+    -fx-font-size: 16px;
+
+    -fx-font-weight: bold;
+
+    -fx-text-fill: #651b2d;
+}
+
+
+/* =========================================================
+   LABELS
+   ========================================================= */
+
+.field-label {
+    -fx-font-size: 14px;
+
+    -fx-text-fill: #4d1727;
+
+    -fx-font-weight: normal;
+}
+
+
+/* =========================================================
+   TEXT FIELDS
+   ========================================================= */
+
+/* =========================================================
+   PROFILE TEXT FIELDS
+   ========================================================= */
+
+.profile-text-field {
+    -fx-background-color: #fffafa;
+
+    -fx-border-color: #f3c2cd;
+
+    -fx-border-width: 1px;
+
+    -fx-border-radius: 20px;
+
+    -fx-background-radius: 20px;
+
+    -fx-padding: 10px 15px;
+
+    -fx-font-family: "Arial";
+
+    -fx-font-size: 13px;
+
+    -fx-text-fill: #170b23;
+
+    -fx-prompt-text-fill: #b9a5ab;
+}
+
+
+.profile-text-field:focused {
+    -fx-background-color: #ffffff;
+
+    -fx-border-color: #c2185b;
+
+    -fx-border-width: 1.5px;
+
+    -fx-border-radius: 20px;
+
+    -fx-background-radius: 20px;
+}
+
+
+.profile-text-field:hover {
+    -fx-border-color: #e6a7b5;
+}
+
+
+.text-field:disabled {
+    -fx-background-color: #faf6f6;
+
+    -fx-text-fill: #9c858b;
+}
+
+
+/* =========================================================
+   COMBO BOX
+   ========================================================= */
+
+.combo-box {
+    -fx-background-color: white;
+
+    -fx-border-color: #e5cdd1;
+
+    -fx-border-radius: 12px;
+
+    -fx-background-radius: 12px;
+
+    -fx-font-size: 14px;
+}
+
+
+.combo-box:focused {
+    -fx-border-color: #9a2941;
+}
+
+
+/* =========================================================
+   CHECKBOX / RADIO
+   ========================================================= */
+
+.check-box {
+    -fx-text-fill: #641c2d;
+
+    -fx-font-size: 14px;
+}
+
+
+.radio-button {
+    -fx-text-fill: #641c2d;
+
+    -fx-font-size: 14px;
+}
+
+
+.radio-button:selected {
+    -fx-text-fill: #8f263d;
+}
+
+
+.check-box:selected .box {
+    -fx-background-color: #8f263d;
+
+    -fx-border-color: #8f263d;
+}
+
+
+/* =========================================================
+   EXPERTISE
+   ========================================================= */
+
+.expertise-box {
+    -fx-background-color: #fffdfd;
+
+    -fx-border-color: #ead5d8;
+
+    -fx-border-radius: 12px;
+
+    -fx-background-radius: 12px;
+
+    -fx-padding: 12px;
+}
+
+
+/* =========================================================
+   LANGUAGES
+   ========================================================= */
+
+.language-box {
+    -fx-background-color: #fffdfd;
+
+    -fx-border-color: #ead5d8;
+
+    -fx-border-radius: 12px;
+
+    -fx-background-radius: 12px;
+
+    -fx-padding: 10px;
+}
+
+
+/* =========================================================
+   TEXT AREA
+   ========================================================= */
+
+/* =========================================================
+   PROFILE TEXT AREA
+   ========================================================= */
+
+.profile-text-area {
+    -fx-background-color: #fffafa;
+
+    -fx-border-color: #f3c2cd;
+
+    -fx-border-width: 1px;
+
+    -fx-border-radius: 20px;
+
+    -fx-background-radius: 20px;
+
+    -fx-padding: 10px 15px;
+
+    -fx-font-family: "Arial";
+
+    -fx-font-size: 13px;
+
+    -fx-text-fill: #170b23;
+}
+
+
+.profile-text-area:focused {
+    -fx-background-color: #ffffff;
+
+    -fx-border-color: #c2185b;
+
+    -fx-border-width: 1.5px;
+
+    -fx-border-radius: 20px;
+
+    -fx-background-radius: 20px;
+}
+
+
+.profile-text-area:hover {
+    -fx-border-color: #e6a7b5;
+}
+
+.profile-text-area .content {
+    -fx-background-color: transparent;
+
+    -fx-background-radius: 20px;
+}
+
+
+/* =========================================================
+   FILE UPLOAD
+   ========================================================= */
+
+.documents-box {
+    -fx-background-color: #fffdfd;
+
+    -fx-border-color: #ead5d8;
+
+    -fx-border-style: dashed;
+
+    -fx-border-radius: 12px;
+
+    -fx-background-radius: 12px;
+
+    -fx-padding: 15px;
+}
+
+
+.file-button {
+    -fx-background-color: transparent;
+
+    -fx-text-fill: #702036;
+
+    -fx-font-size: 14px;
+
+    -fx-cursor: hand;
+}
+
+
+.file-label {
+    -fx-text-fill: #99747d;
+
+    -fx-font-size: 12px;
+}
+
+
+/* =========================================================
+   VERIFICATION
+   ========================================================= */
+
+.verification-text {
+    -fx-text-fill: #682032;
+
+    -fx-font-size: 14px;
+}
+
+
+.pending-badge {
+    -fx-background-color: white;
+
+    -fx-border-color: #e4c8cc;
+
+    -fx-border-radius: 20px;
+
+    -fx-background-radius: 20px;
+
+    -fx-padding: 5px 13px;
+
+    -fx-text-fill: #7d3a49;
+
+    -fx-font-size: 12px;
+}
+
+
+/* =========================================================
+   CONSULTATION
+   ========================================================= */
+
+.consultation-box {
+    -fx-border-color: #ead5d8;
+
+    -fx-border-radius: 14px;
+
+    -fx-background-radius: 14px;
+
+    -fx-padding: 15px;
+}
+
+
+/* =========================================================
+   AVATARS
+   ========================================================= */
+
+.large-avatar {
+    -fx-background-color: #8f263d;
+
+    -fx-background-radius: 50%;
+
+    -fx-text-fill: white;
+
+    -fx-font-size: 17px;
+
+    -fx-font-weight: bold;
+
+    -fx-padding: 20px;
+}
+
+
+/* =========================================================
+   SAVE BUTTON
+   ========================================================= */
+
+.save-button {
+    -fx-background-color: #8f263d;
+
+    -fx-background-radius: 12px;
+
+    -fx-text-fill: white;
+
+    -fx-font-size: 15px;
+
+    -fx-font-weight: bold;
+
+    -fx-padding: 12px 25px;
+
+    -fx-cursor: hand;
+}
+
+
+.save-button:hover {
+    -fx-background-color: #741f32;
+}
+
+
+.save-top-button {
+    -fx-background-color: #8f263d;
+
+    -fx-background-radius: 12px;
+
+    -fx-text-fill: white;
+
+    -fx-font-size: 14px;
+
+    -fx-font-weight: bold;
+
+    -fx-padding: 11px 20px;
+
+    -fx-cursor: hand;
+}
+
+
+.save-top-button:hover {
+    -fx-background-color: #741f32;
+}
+
+
+/* =========================================================
+   SCROLL PANE
+   ========================================================= */
+
+.profile-scroll {
+    -fx-background-color: #fff8f8;
+}
+
+
+.profile-scroll>.viewport {
+    -fx-background-color: #fff8f8;
+}
+
+
+.scroll-bar:vertical {
+    -fx-background-color: transparent;
+}
+
+
+.scroll-bar:vertical .thumb {
+    -fx-background-color: #c18a96;
+
+    -fx-background-radius: 10px;
+}

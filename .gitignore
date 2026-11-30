@@ -1,0 +1,25 @@
+# Local secrets and environment configuration
+.env
+.env.*
+!.env.example
+**/serviceAccountKey.json
+**/*firebase-adminsdk*.json
+**/*service-account*.json
+*.pem
+*.key
+
+# Build output
+target/
+*.class
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+
+# Logs and temporary archives
+*.log
+*.zip
+
+# Local data and exports
+patient_history.txt

@@ -1,0 +1,1240 @@
+/* ============================================================
+   HERHEALTH DOCTOR DASHBOARD UI THEME
+   Version: 2.0 FINAL (Dark Maroon + Pink Accent Unified)
+   Based on UI/UX Design Specifications Section 6
+   Covers: All 11 Doctor Screen Modules
+   ============================================================ */
+
+/* ============================================================
+   1. ROOT & GLOBAL SETTINGS
+   ============================================================ */
+
+.root {
+    -fx-font-family: "Arial";
+    -fx-font-size: 14px;
+    -fx-background-color: #f8dbe3;
+}
+
+/* ============================================================
+   2. SIDEBAR - DARK MAROON THEME (#3d1f2b)
+   ============================================================ */
+
+.sidebar {
+    -fx-background-color: #3C2A2E;
+    -fx-border-color: transparent;
+    -fx-border-width: 0 1px 0 0;
+    -fx-pref-width: 280px;
+}
+
+/* Brand Section */
+.brand-section {
+    -fx-border-color: transparent #5c3040 transparent transparent;
+    -fx-border-width: 0 0 1px 0;
+    -fx-padding: 18px 10px;
+}
+
+.logo-title {
+    -fx-font-family: "Arial";
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #ffffff;
+}
+
+.logo-subtitle {
+    -fx-font-family: "Arial";
+    -fx-font-size: 12px;
+    -fx-font-weight: normal;
+    -fx-text-fill: #d4a5b3;
+}
+
+.logo-circle {
+    -fx-background-color: #4A1C24;
+    -fx-background-radius: 50%;
+    -fx-text-fill: #ffffff;
+    -fx-min-width: 55px;
+    -fx-min-height: 55px;
+    -fx-max-width: 55px;
+    -fx-max-height: 55px;
+    -fx-alignment: center;
+    -fx-font-size: 24px;
+}
+
+/* Menu Items */
+.menu-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: #e8d4dc;
+    -fx-font-family: "Arial";
+    -fx-font-size: 13.5px;
+    -fx-background-radius: 20px;
+    -fx-padding: 10px 14px;
+    -fx-cursor: hand;
+}
+
+.menu-button:hover {
+    -fx-background-color: transparent;
+    -fx-text-fill: #e8d4dc;
+}
+
+.menu-button-active {
+    -fx-background-color: #d5a6bb;
+    -fx-text-fill: #ffffff;
+    -fx-font-weight: bold;
+    -fx-background-radius: 20px;
+    -fx-padding: 10px 14px;
+    -fx-cursor: hand;
+    -fx-pref-width: 220px;
+    -fx-max-width: 220px;
+    -fx-alignment: center-left;
+}
+
+.menu-button-active:hover {
+    -fx-background-color: #d5a6bb;
+    -fx-text-fill: #ffffff;
+}
+
+/* User Card Bottom */
+.user-card {
+    -fx-background-color: rgba(255,255,255,0.06);
+    -fx-background-radius: 18px;
+    -fx-padding: 12px;
+}
+
+.avatar {
+    -fx-background-color: #4A1C24;
+    -fx-background-radius: 50%;
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-min-width: 40px;
+    -fx-min-height: 40px;
+    -fx-max-width: 40px;
+    -fx-max-height: 40px;
+    -fx-alignment: center;
+}
+
+.doctor-name {
+    -fx-font-family: "Arial";
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #ffffff;
+}
+
+.doctor-email {
+    -fx-font-family: "Arial";
+    -fx-font-size: 11px;
+    -fx-text-fill: #d4a5b3;
+}
+
+.logout-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: #e8d4dc;
+    -fx-font-size: 13px;
+    -fx-cursor: hand;
+    -fx-padding: 5px 0 0 0;
+}
+
+.logout-button:hover { -fx-text-fill: #ffffff; }
+
+/* ============================================================
+   3. TOP BAR (White bg, #f0c5d1 border, 65px height)
+   ============================================================ */
+
+.top-bar {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #f0c5d1;
+    -fx-border-width: 0 0 1px 0;
+    -fx-pref-height: 65px;
+    -fx-min-height: 65px;
+    -fx-max-height: 65px;
+    -fx-padding: 0 25px;
+}
+
+.top-icon {
+    -fx-font-size: 26px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #3d1f2b;
+    -fx-background-color: transparent;
+    -fx-background-radius: 0;
+    -fx-border-color: transparent;
+    -fx-border-width: 0;
+    -fx-padding: 0;
+    -fx-cursor: hand;
+}
+.top-icon:hover { -fx-text-fill: #7d3649; }
+
+.notification-badge {
+    -fx-background-color: #d75b78;
+    -fx-background-radius: 50%;
+    -fx-border-color: transparent;
+    -fx-border-width: 0;
+    -fx-border-radius: 50%;
+    -fx-text-fill: white;
+    -fx-font-size: 10px;
+    -fx-font-weight: bold;
+    -fx-padding: 2px 6px 2px 6px;
+    -fx-alignment: center;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.18), 3, 0.2, 0, 1);
+}
+
+.top-profile {
+    -fx-background-color: #4A1C24;
+    -fx-background-radius: 50%;
+    -fx-border-color: transparent;
+    -fx-border-width: 0;
+    -fx-border-radius: 50%;
+    -fx-text-fill: #ffffff;
+    -fx-font-family: "Arial";
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-min-width: 40px;
+    -fx-min-height: 40px;
+    -fx-max-width: 40px;
+    -fx-max-height: 40px;
+    -fx-pref-width: 40px;
+    -fx-pref-height: 40px;
+    -fx-padding: 0;
+    -fx-graphic-text-gap: 0;
+    -fx-alignment: center;
+    -fx-text-alignment: center;
+    -fx-cursor: hand;
+}
+
+.top-profile:hover {
+    -fx-background-color: #5b252e;
+}
+
+/* Legacy compatible */
+.profile-circle {
+    -fx-background-color: #4A1C24;
+    -fx-background-radius: 50%;
+    -fx-text-fill: #ffffff;
+    -fx-min-width: 40px;
+    -fx-min-height: 40px;
+    -fx-alignment: center;
+    -fx-cursor: hand;
+}
+
+/* ============================================================
+   4. PAGE BACKGROUND & CONTENT AREAS (#f8dbe3 soft pink)
+   ============================================================ */
+
+.page-background,
+.doctor-content,
+.appointment-page,
+.consultation-page,
+.diet-page,
+.ai-summary-page,
+.notification-page {
+    -fx-background-color: #f8dbe3;
+}
+
+.doctor-scroll,
+.appointment-scroll,
+.consultation-scroll,
+.diet-scroll {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+}
+.doctor-scroll > .viewport,
+.appointment-scroll > .viewport,
+.consultation-scroll > .viewport,
+.diet-scroll > .viewport {
+    -fx-background-color: #f8dbe3;
+}
+
+/* Typography (Spec 6.2) */
+.page-title { -fx-font-family: Georgia; -fx-font-size: 30px; -fx-font-weight: bold; -fx-text-fill: #170b23; }
+.section-title { -fx-font-family: Georgia; -fx-font-size: 19px; -fx-font-weight: bold; -fx-text-fill: #170b23; }
+.card-title { -fx-font-family: Georgia; -fx-font-size: 17px; -fx-font-weight: bold; -fx-text-fill: #170b23; }
+.page-subtitle {
+    -fx-font-family: Arial;
+    -fx-font-size: 14.5px;
+    -fx-text-fill: #835e6f;
+}
+
+.stat-name { -fx-font-family: Arial; -fx-font-size: 12px; -fx-text-fill: #855065; }
+.stat-value { -fx-font-family: Georgia; -fx-font-size: 28px; -fx-font-weight: bold; -fx-text-fill: #170b23; }
+
+/* Body text defaults */
+.label, .text-field, .text-area { -fx-font-family: Arial; }
+
+/* ============================================================
+   5. CONTENT CARDS (White cards, #f3c2cd borders, 20px radius)
+   ============================================================ */
+
+.content-card,
+.stat-card,
+.appointment-card,
+.diet-plan-card {
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 20px;
+    -fx-border-color: #f3c2cd;
+    -fx-border-width: 1px;
+    -fx-border-radius: 20px;
+    -fx-effect: dropshadow(gaussian, rgba(183,19,91,0.05), 10, 0, 0, 3);
+}
+
+.content-card:hover,
+.appointment-card:hover,
+.diet-plan-card:hover,
+.stat-card:hover {
+    -fx-effect: dropshadow(gaussian, rgba(183,19,91,0.12), 15, 0, 0, 4);
+}
+
+/* ============================================================
+   6. BUTTONS (Spec 6.3 - Primary 25px radius #b7135b)
+   ============================================================ */
+
+.primary-button {
+    -fx-background-color: #b7135b;
+    -fx-text-fill: #ffffff;
+    -fx-font-family: Arial;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 25px;
+    -fx-padding: 10px 22px;
+    -fx-cursor: hand;
+    -fx-border: none;
+}
+.primary-button:hover { -fx-background-color: #99104c; }
+.primary-button:pressed { -fx-background-color: #7a0d3d; }
+
+.secondary-button {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #f3c2cd;
+    -fx-border-width: 1px;
+    -fx-background-radius: 18px;
+    -fx-border-radius: 18px;
+    -fx-text-fill: #613045;
+    -fx-font-family: Arial;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-padding: 10px 16px;
+    -fx-cursor: hand;
+}
+.secondary-button:hover { -fx-background-color: #fdf1f4; }
+
+.accept-button {
+    -fx-background-color: #b7135b;
+    -fx-text-fill: white;
+    -fx-background-radius: 12px;
+    -fx-font-weight: bold;
+    -fx-font-size: 12px;
+    -fx-padding: 9px 14px;
+    -fx-cursor: hand;
+}
+.accept-button:hover { -fx-background-color: #99104c; }
+
+.small-button {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #f3c2cd;
+    -fx-border-width: 1px;
+    -fx-background-radius: 18px;
+    -fx-text-fill: #651e2a;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-padding: 8px 13px;
+    -fx-cursor: hand;
+}
+.small-button:hover { -fx-background-color: #fff0f3; }
+
+.reject-button {
+    -fx-background-color: #d32f2f;
+    -fx-text-fill: white;
+    -fx-background-radius: 25px;
+    -fx-font-weight: bold;
+    -fx-font-size: 12px;
+    -fx-padding: 9px 15px;
+    -fx-cursor: hand;
+}
+.cancel-button { -fx-background-color: transparent; -fx-text-fill: #613045; -fx-font-size: 12px; -fx-cursor: hand; }
+.cancel-button:hover { -fx-text-fill: #d32f2f; }
+
+/* Quick Action Buttons (Dashboard) */
+.quick-action-btn {
+    -fx-background-color: #fffafa;
+    -fx-border-color: #ead7da;
+    -fx-border-width: 1px;
+    -fx-border-radius: 18px;
+    -fx-padding: 7px 10px;
+    -fx-cursor: hand;
+}
+.quick-action-btn:hover { -fx-background-color: #fde8ed; -fx-border-color: #e7b6c1; }
+.quick-action-icon { -fx-font-size: 15px; -fx-text-fill: #4b1720; }
+.quick-action-text { -fx-font-size: 12px; -fx-font-weight: bold; -fx-text-fill: #4b1720; }
+
+/* Navigation Quick Buttons (Notifications Page) */
+.quick-button {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #f3c2cd;
+    -fx-border-width: 1px;
+    -fx-background-radius: 14px;
+    -fx-text-fill: #651e2a;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-padding: 10px 18px;
+    -fx-cursor: hand;
+    -fx-pref-width: 145px;
+}
+.quick-button:hover { -fx-background-color: #fff0f3; -fx-text-fill: #b7135b; }
+
+.link-button {
+    -fx-background-color: #fff4f6;
+    -fx-border-color: #f3c2cd;
+    -fx-border-width: 1px;
+    -fx-background-radius: 18px;
+    -fx-border-radius: 18px;
+    -fx-text-fill: #8f263d;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-padding: 8px 15px;
+    -fx-cursor: hand;
+}
+.link-button:hover { -fx-background-color: #fce1e7; }
+
+/* ============================================================
+   7. INPUT FIELDS (Search 25px radius, Filters 20px)
+   ============================================================ */
+
+.search-field,
+.profile-text-field {
+    -fx-background-color: #fffafa;
+    -fx-border-color: #f3c2cd;
+    -fx-border-width: 1px;
+    -fx-background-radius: 22px;
+    -fx-border-radius: 22px;
+    -fx-padding: 10px 15px;
+    -fx-font-size: 13px;
+    -fx-text-fill: #170b23;
+    -fx-prompt-text-fill: #b9a5ab;
+}
+.search-field:focused,
+.profile-text-field:focused { -fx-border-color: #b7135b; -fx-border-width: 2px; }
+
+.filter-combo {
+    -fx-background-color: #fffafa;
+    -fx-border-color: #f3c2cd;
+    -fx-border-width: 1px;
+    -fx-background-radius: 20px;
+    -fx-border-radius: 20px;
+    -fx-font-size: 12px;
+    -fx-text-fill: #613045;
+}
+.filter-combo:focused { -fx-border-color: #b7135b; }
+
+.filter-bar {
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 18px;
+    -fx-border-color: #f3c2cd;
+    -fx-border-radius: 18px;
+    -fx-border-width: 1px;
+}
+
+/* =========================================================
+   PROFILE ABOUT TEXT AREA
+   ========================================================= */
+
+.profile-text-area {
+    -fx-background-color: #fffafa;
+    -fx-background-insets: 0;
+    -fx-background-radius: 20px;
+
+    -fx-border-color: #f3c2cd;
+    -fx-border-width: 1px;
+    -fx-border-radius: 20px;
+
+    -fx-font-family: Arial;
+    -fx-font-size: 14px;
+    -fx-text-fill: #170b23;
+    -fx-prompt-text-fill: #b9a5ab;
+
+    -fx-padding: 0;
+}
+
+/* Remove JavaFX default gray background */
+.profile-text-area .content {
+    -fx-background-color: #fffafa;
+    -fx-background-insets: 0;
+    -fx-background-radius: 20px;
+}
+
+/* TextArea internal ScrollPane */
+.profile-text-area .scroll-pane {
+    -fx-background-color: transparent;
+    -fx-background-insets: 0;
+    -fx-background-radius: 20px;
+    -fx-border-color: transparent;
+}
+
+/* ScrollPane viewport */
+.profile-text-area .scroll-pane .viewport {
+    -fx-background-color: transparent;
+    -fx-background-radius: 20px;
+}
+
+/* Hover */
+.profile-text-area:hover {
+    -fx-border-color: #e5a6b5;
+}
+
+/* Focus */
+.profile-text-area:focused {
+    -fx-border-color: #c2185b;
+    -fx-border-width: 2px;
+}
+
+/* Profile specific labels */
+.profile-section-title { -fx-font-family: Georgia; -fx-font-size: 16px; -fx-font-weight: bold; -fx-text-fill: #5a1930; }
+.profile-field-label { -fx-font-family: Arial; -fx-font-size: 14px; -fx-font-weight: bold; -fx-text-fill: #3f1b29; }
+
+/* Profile Image Upload Container (NEW for DoctorProfile.java) */
+.profile-image-container {
+    -fx-background-color: #f8dbe3;
+    -fx-background-radius: 20px;
+    -fx-border-color: #f3c2cd;
+    -fx-border-width: 2px;
+    -fx-border-radius: 20px;
+}
+.profile-image-initials {
+    -fx-font-family: Georgia;
+    -fx-font-size: 36px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #b7135b;
+}
+
+/* ============================================================
+   8. STATUS BADGES
+   All badges = rounded pill shape + NO BORDER
+   ============================================================ */
+
+.status-badge {
+    -fx-padding: 5px 12px;
+    -fx-background-radius: 50px;
+    -fx-border-radius: 50px;
+    -fx-border-color: transparent;
+    -fx-border-width: 0;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-alignment: center;
+}
+
+
+/* SUCCESS / ACCEPTED / COMPLETED */
+
+.accepted-badge,
+.completed-badge,
+.badge-success {
+    -fx-background-color: #e0f2f1;
+    -fx-background-radius: 50px;
+    -fx-border-color: transparent;
+    -fx-border-width: 0;
+    -fx-border-radius: 50px;
+    -fx-text-fill: #00796b;
+    -fx-padding: 5px 12px;
+}
+
+
+/* PENDING / WARNING */
+
+.pending-badge,
+.badge-warning {
+    -fx-background-color: #fff3e0;
+    -fx-background-radius: 50px;
+    -fx-border-color: transparent;
+    -fx-border-width: 0;
+    -fx-background-radius: 50px;
+    -fx-border-radius: 50px;
+    -fx-text-fill: #e65100;
+    -fx-padding: 5px 12px;
+}
+
+
+/* REJECTED / EMERGENCY / DANGER */
+
+.rejected-badge,
+.emergency-badge,
+.danger-badge {
+    -fx-background-color: #fdecee;
+    -fx-background-radius: 50px;
+    -fx-border-color: transparent;
+    -fx-border-width: 0;
+    -fx-border-radius: 50px;
+    -fx-text-fill: #d32f2f;
+    -fx-padding: 5px 12px;
+}
+
+
+/* INFO / PURPLE */
+
+.tag-pink,
+.badge-info {
+    -fx-background-color: #ede7f6;
+    -fx-background-radius: 50px;
+    -fx-border-color: transparent;
+    -fx-border-width: 0;
+    -fx-border-radius: 50px;
+    -fx-text-fill: #4527a0;
+    -fx-padding: 5px 12px;
+}
+
+
+/* CONDITION TAG */
+
+.condition-tag {
+    -fx-background-color: #fce8ef;
+    -fx-background-radius: 50px;
+    -fx-border-color: transparent;
+    -fx-border-width: 0;
+    -fx-border-radius: 50px;
+    -fx-text-fill: #7a1a2f;
+    -fx-padding: 5px 12px;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+}
+
+
+/* HIGH RISK */
+
+.risk-high {
+    -fx-background-color: #fdecee;
+    -fx-background-radius: 50px;
+    -fx-border-color: transparent;
+    -fx-border-width: 0;
+    -fx-border-radius: 50px;
+    -fx-text-fill: #d32f2f;
+    -fx-padding: 5px 12px;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+}
+
+
+/* MODERATE RISK */
+
+.risk-moderate {
+    -fx-background-color: #fff3e0;
+    -fx-background-radius: 50px;
+    -fx-border-color: transparent;
+    -fx-border-width: 0;
+    -fx-border-radius: 50px;
+    -fx-text-fill: #e65100;
+    -fx-padding: 5px 12px;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+}
+
+
+/* LOW RISK */
+
+.risk-low {
+    -fx-background-color: #e0f2f1;
+    -fx-background-radius: 50px;
+    -fx-border-color: transparent;
+    -fx-border-width: 0;
+    -fx-border-radius: 50px;
+    -fx-text-fill: #00796b;
+    -fx-padding: 5px 12px;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+}
+
+
+/* HEALTH SCORE */
+
+.health-score {
+    -fx-background-color: #e0f2f1;
+    -fx-background-radius: 50px;
+    -fx-border-color: transparent;
+    -fx-border-width: 0;
+    -fx-border-radius: 50px;
+    -fx-padding: 5px 12px;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #00796b;
+}
+
+/* ============================================================
+   9. TABLE STYLING (Appointments/Patients)
+   ============================================================ */
+
+.patient-table,
+.appointment-table {
+    -fx-background-color: white;
+    -fx-background-radius: 20px;
+    -fx-border-color: #f3c2cd;
+    -fx-border-radius: 20px;
+    -fx-border-width: 1px;
+}
+
+.patient-table .column-header-background,
+.appointment-table .column-header-background {
+    -fx-background-color: #fff1f5;
+    -fx-background-radius: 20px 20px 0 0;
+    -fx-padding: 10px 0 0 0;
+}
+.patient-table .column-header,
+.appointment-table .column-header { -fx-background-color: transparent; -fx-border-color: transparent; -fx-padding: 12px 10px; }
+.patient-table .column-header .label,
+.appointment-table .column-header .label {
+    -fx-font-family: Arial; -fx-font-size: 12px; -fx-font-weight: bold; -fx-text-fill: #613045;
+}
+
+.patient-table .table-row-cell,
+.appointment-table .table-row-cell {
+    -fx-background-color: white; -fx-border-color: #f7e2e7; -fx-border-width: 0 0 1px 0; -fx-padding: 8px 0;
+}
+.patient-table .table-row-cell:hover,
+.appointment-table .table-row-cell:hover { -fx-background-color: #fff5f7; }
+.patient-table .table-row-cell:selected,
+.appointment-table .table-row-cell:selected { -fx-background-color: #fde8ef; }
+
+.patient-table .table-cell,
+.appointment-table .table-cell {
+    -fx-font-family: Arial; -fx-font-size: 13px; -fx-text-fill: #613045; -fx-border-color: transparent; -fx-alignment: CENTER_LEFT;
+}
+.patient-table .filler, .appointment-table .filler { -fx-background-color: #fff1f5; }
+
+.table-avatar {
+    -fx-background-color: #f8dbe3; -fx-background-radius: 50%; -fx-text-fill: #7a1a2f;
+    -fx-font-size: 11px; -fx-font-weight: bold;
+    -fx-min-width: 38px; -fx-min-height: 38px; -fx-max-width: 38px; -fx-max-height: 38px;
+    -fx-alignment: center;
+}
+.table-patient-name { -fx-font-family: Arial; -fx-font-size: 13px; -fx-font-weight: bold; -fx-text-fill: #170b23; }
+.table-patient-details { -fx-font-size: 11px; -fx-text-fill: #855065; }
+
+.view-button {
+    -fx-background-color: #fce8ef; -fx-text-fill: #b7135b; -fx-background-radius: 15px;
+    -fx-padding: 6px 14px; -fx-font-size: 11px; -fx-font-weight: bold; -fx-cursor: hand;
+}
+.view-button:hover { -fx-background-color: #b7135b; -fx-text-fill: white; }
+
+/* ============================================================
+   10. PATIENT AVATARS & INFO CARDS
+   ============================================================ */
+
+.patient-avatar {
+    -fx-background-color: #f8dbe3; -fx-background-radius: 50%; -fx-text-fill: #7a1a2f;
+    -fx-font-size: 12px; -fx-font-weight: bold;
+    -fx-min-width: 42px; -fx-min-height: 42px; -fx-max-width: 42px; -fx-max-height: 42px;
+    -fx-alignment: center;
+}
+.small-avatar {
+    -fx-background-color: #f8dbe3; -fx-background-radius: 50%; -fx-text-fill: #7a1a2f;
+    -fx-font-size: 11px; -fx-min-width: 34px; -fx-min-height: 34px; -fx-max-width: 34px; -fx-max-height: 34px;
+    -fx-alignment: center;
+}
+.patient-name { -fx-font-family: Arial; -fx-font-size: 14px; -fx-font-weight: bold; -fx-text-fill: #170b23; }
+.patient-description { -fx-font-family: Arial; -fx-font-size: 12px; -fx-text-fill: #855065; }
+.appointment-time { -fx-font-family: Arial; -fx-font-size: 13px; -fx-font-weight: bold; -fx-text-fill: #170b23; }
+.date-label { -fx-font-size: 11px; -fx-text-fill: #855065; }
+
+.risk-row { -fx-padding: 8px 0; }
+
+/* Diet Plan Details */
+.plan-detail-title { -fx-font-size: 11px; -fx-text-fill: #855065; }
+.plan-detail-value { -fx-font-size: 13px; -fx-font-weight: bold; -fx-text-fill: #170b23; }
+.completed-plan-row { -fx-padding: 8px 0; }
+
+/* ============================================================
+   11. AI SUMMARY SECTION
+   ============================================================ */
+
+.ai-selector-card { -fx-background-color: white; -fx-background-radius: 16px; -fx-border-color: #f3c2cd; -fx-border-width: 1px; }
+.selector-title { -fx-font-size: 13px; -fx-font-weight: bold; -fx-text-fill: #170b23; }
+.patient-combo { -fx-background-color: #fff4f5; -fx-border-color: #ead7da; -fx-border-radius: 12px; -fx-font-size: 13px; }
+
+.ai-health-card { -fx-background-color: white; -fx-background-radius: 16px; -fx-border-color: #f3c2cd; -fx-border-width: 1px; }
+.ai-health-description-normal { -fx-text-fill: #92283b; -fx-font-size: 11px; -fx-font-weight: bold; }
+.ai-health-description-success { -fx-text-fill: #20824e; -fx-font-size: 11px; -fx-font-weight: bold; }
+.ai-health-description-warning { -fx-text-fill: #a56a12; -fx-font-size: 11px; -fx-font-weight: bold; }
+.ai-health-description-danger { -fx-text-fill: #d82d3e; -fx-font-size: 11px; -fx-font-weight: bold; }
+
+.ai-summary-card {
+    -fx-background-color: #fff0f3;
+    -fx-background-radius: 18px;
+    -fx-border-color: #efd4da;
+    -fx-border-width: 1px;
+}
+.ai-icon {
+    -fx-background-color: #ede7f6; -fx-background-radius: 12px; -fx-text-fill: #4527a0;
+    -fx-min-width: 38px; -fx-min-height: 38px; -fx-max-width: 38px; -fx-max-height: 38px;
+    -fx-alignment: center; -fx-font-size: 18px; -fx-font-weight: bold;
+}
+.ai-generated-label { -fx-font-size: 11px; -fx-text-fill: #9a646d; }
+.ai-summary-text { -fx-font-size: 14px; -fx-text-fill: #4b1720; -fx-line-spacing: 3px; }
+.ai-disclaimer { -fx-background-color: #fff8f8; -fx-background-radius: 10px; -fx-padding: 10px; -fx-font-size: 11px; -fx-text-fill: #8b646b; }
+
+.observation-icon { -fx-text-fill: #b7135b; -fx-font-size: 14px; -fx-font-weight: bold; }
+.observation-text { -fx-font-size: 13px; -fx-text-fill: #5d2731; }
+.recommendation-number {
+    -fx-background-color: #fce5e8; -fx-background-radius: 50%; -fx-text-fill: #b7135b;
+    -fx-font-size: 11px; -fx-font-weight: bold;
+    -fx-min-width: 26px; -fx-min-height: 26px; -fx-max-width: 26px; -fx-max-height: 26px;
+    -fx-alignment: center;
+}
+.recommendation-text { -fx-font-size: 13px; -fx-text-fill: #5d2731; }
+
+.report-row { -fx-padding: 10px 5px; -fx-border-color: #f0e3e5; -fx-border-width: 0 0 1px 0; }
+.report-test { -fx-font-size: 13px; -fx-font-weight: bold; -fx-text-fill: #170b23; -fx-min-width: 110px; }
+.report-value { -fx-font-size: 13px; -fx-text-fill: #613045; }
+.report-review-badge { -fx-background-color: #fff4df; -fx-background-radius: 50px; -fx-text-fill: #a56a12; -fx-font-size: 11px; -fx-font-weight: bold; -fx-padding: 7px 12px; }
+
+/* ============================================================
+   12. CALENDAR WIDGET (Dashboard Next 14 Days)
+   NEW - Replaces inline styles in Dashboard.java createCalendarDay()
+   ============================================================ */
+
+.calendar-day-selected {
+    -fx-background-color: #f8eef1;
+    -fx-border-color: #c98594;
+    -fx-border-width: 1px;
+    -fx-border-radius: 14px;
+    -fx-background-radius: 14px;
+}
+
+.calendar-day-normal {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #efd9de;
+    -fx-border-width: 1px;
+    -fx-border-radius: 14px;
+    -fx-background-radius: 14px;
+}
+
+.calendar-label-date {
+    -fx-font-family: Arial;
+    -fx-font-size: 11px;
+    -fx-text-fill: #613045;
+}
+
+.calendar-label-count {
+    -fx-font-family: Arial;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #613045;
+}
+
+/* ============================================================
+   13. NOTIFICATION CENTER
+   ============================================================ */
+
+.notification-row {
+    -fx-padding: 14px 12px;
+    -fx-border-color: transparent;
+}
+.notification-row:hover { -fx-background-color: #fff9fa; }
+
+.notification-dot {
+    -fx-text-fill: #b7135b;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+}
+.notification-dot-light {
+    -fx-text-fill: #d9aeb6;
+    -fx-font-size: 14px;
+}
+
+.notification-page .notification-title {
+    -fx-font-size: 14px; -fx-font-weight: bold; -fx-text-fill: #170b23;
+}
+.notification-page .date-label { -fx-font-size: 11px; -fx-text-fill: #855065; }
+
+/* Tabs (if used anywhere) */
+.tabs-container { -fx-background-color: #f3dce3; -fx-background-radius: 20px; -fx-padding: 4px; }
+.tab-button { -fx-background-color: transparent; -fx-text-fill: #855065; -fx-background-radius: 20px; -fx-padding: 9px 14px; -fx-cursor: hand; -fx-font-size: 13px; }
+.tab-button:hover { -fx-background-color: #ffffff; }
+.tab-active { -fx-background-color: #ffffff; -fx-text-fill: #613045; -fx-font-weight: bold; }
+
+.calendar-button {
+    -fx-background-color: #ffffff; -fx-border-color: #f3c2cd; -fx-border-width: 1px;
+    -fx-background-radius: 18px; -fx-border-radius: 18px; -fx-padding: 10px 17px;
+    -fx-font-family: Arial; -fx-font-size: 13px; -fx-font-weight: bold; -fx-text-fill: #613045; -fx-cursor: hand;
+}
+.calendar-button:hover { -fx-background-color: #fdf1f4; }
+
+.date-picker { -fx-background-color: #ffffff; -fx-border-color: #f3c2cd; -fx-border-radius: 15px; -fx-background-radius: 15px; }
+.date-picker .text-field { -fx-background-color: transparent; -fx-text-fill: #613045; -fx-font-size: 12px; }
+.date-picker .arrow-button { -fx-background-color: transparent; }
+
+/* ============================================================
+   14. SCROLLBARS
+   ============================================================ */
+
+.scroll-bar:vertical { -fx-background-color: transparent; -fx-pref-width: 8px; -fx-padding: 2px; }
+.scroll-bar:vertical .thumb { -fx-background-color: #d7a1b1; -fx-background-radius: 4px; }
+.scroll-bar:vertical .thumb:hover { -fx-background-color: #b7135b; }
+.scroll-bar:vertical .increment-button, .scroll-bar:vertical .decrement-button { -fx-opacity: 0; -fx-pref-height: 0; }
+
+/* ============================================================
+   15. DIALOGS / ALERTS
+   ============================================================ */
+
+.dialog-pane {
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 20px;
+}
+.dialog-pane .header-panel { -fx-background-color: #f8dbe3; -fx-background-radius: 20px 20px 0 0; }
+.dialog-pane .content { -fx-text-fill: #170b23; -fx-padding: 20px; }
+.dialog-pane .button-bar .button { -fx-background-color: #b7135b; -fx-text-fill: white; -fx-cursor: hand; -fx-background-radius: 25px; }
+
+/* =========================================================
+   COMMON ROUND BUTTON STYLE
+   ========================================================= */
+
+.button,
+.small-button,
+.cancel-button {
+    -fx-background-radius: 20px;
+    -fx-border-radius: 20px;
+    -fx-border-width: 0;
+    -fx-border-color: transparent;
+    -fx-padding: 8px 18px;
+    -fx-cursor: hand;
+}
+
+/* Search / View Plan / Edit / Delete */
+.small-button {
+    -fx-background-color: #e8f5f1;
+    -fx-text-fill: #246b5a;
+    -fx-background-radius: 20;
+    -fx-border-radius: 20;
+    -fx-border-width: 0;
+}
+
+/* Hover */
+.small-button:hover {
+    -fx-background-color: #d5eee7;
+}
+
+/* Create Diet Plan */
+.primary-button {
+    -fx-background-color: #4caf8f;
+    -fx-text-fill: white;
+    -fx-background-radius: 20;
+    -fx-border-radius: 20;
+    -fx-border-width: 0;
+}
+
+/* Search button */
+.search-button {
+    -fx-background-color: #e8f5f1;
+    -fx-text-fill: #246b5a;
+    -fx-background-radius: 20;
+    -fx-border-radius: 20;
+    -fx-border-width: 0;
+}
+
+/* Delete / Cancel */
+.cancel-button {
+    -fx-background-color: #fdeaea;
+    -fx-text-fill: #d9534f;
+    -fx-background-radius: 20;
+    -fx-border-radius: 20;
+    -fx-border-width: 0;
+}
+
+.cancel-button:hover {
+    -fx-background-color: #f8d6d6;
+}
+
+/* =========================================================
+   SELECTED MAIN BUTTONS - MAROON
+   Only these buttons are changed
+   ========================================================= */
+
+.start-consultation-button,
+.view-all-notifications-button,
+.create-diet-plan-button,
+.generate-summary-button,
+.upload-profile-button,
+.save-profile-button {
+    -fx-background-color: #7a1a2f;
+    -fx-text-fill: white;
+    -fx-font-family: Arial;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 20px;
+    -fx-border-radius: 20px;
+    -fx-border-width: 0;
+    -fx-padding: 10px 18px;
+    -fx-cursor: hand;
+}
+
+.start-consultation-button:hover,
+.view-all-notifications-button:hover,
+.create-diet-plan-button:hover,
+.generate-summary-button:hover,
+.upload-profile-button:hover,
+.save-profile-button:hover {
+    -fx-background-color: #651526;
+}
+
+.start-consultation-button:pressed,
+.view-all-notifications-button:pressed,
+.create-diet-plan-button:pressed,
+.generate-summary-button:pressed,
+.upload-profile-button:pressed,
+.save-profile-button:pressed {
+    -fx-background-color: #4f1020;
+}
+
+/* ============================================================
+   16. WORKPLACE RADIOS & HOSPITAL ENTRIES (Doctor Profile)
+   ============================================================ */
+
+/* Box-free radio buttons: the circle is removed, only a small
+   maroon dot remains as the selection indicator.
+   (The radio circle is drawn with background LAYERS on the
+   .radio sub-region, so it must be removed via background,
+   not border.) */
+.workplace-radio {
+    -fx-text-fill: #3D1F26;
+    -fx-font-family: Arial;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+}
+
+.workplace-radio .radio {
+    -fx-background-color: transparent;
+}
+
+.workplace-radio .radio:focused {
+    -fx-background-color: transparent;
+}
+
+.workplace-radio .radio:selected {
+    -fx-background-color: #b7135b;
+    -fx-background-insets: 2.5;
+    -fx-background-radius: 4.785em;
+}
+
+/* Sub-card for each hospital inside Hospital Details */
+.hospital-entry {
+    -fx-background-color: #FFF8FA;
+    -fx-background-radius: 14px;
+    -fx-border-color: #F3C2CD;
+    -fx-border-radius: 14px;
+    -fx-border-width: 1px;
+}
+
+/* "Hospital 1 / 2 / 3" header inside each entry */
+.hospital-entry-title {
+    -fx-font-family: Arial;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #3D1F26;
+}
+
+/* ============================================================
+   17. AVAILABILITY STATUS (Doctor Profile top bar pill)
+   ============================================================ */
+
+.status-pill-available {
+    -fx-background-color: #e0f2f1;
+    -fx-background-radius: 50px;
+    -fx-border-radius: 50px;
+    -fx-text-fill: #00796b;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-padding: 6px 14px;
+    -fx-alignment: center;
+}
+
+.status-pill-busy {
+    -fx-background-color: #fff3e0;
+    -fx-background-radius: 50px;
+    -fx-border-radius: 50px;
+    -fx-text-fill: #e65100;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-padding: 6px 14px;
+    -fx-alignment: center;
+}
+
+.status-pill-offline {
+    -fx-background-color: #f3e2e7;
+    -fx-background-radius: 50px;
+    -fx-border-radius: 50px;
+    -fx-text-fill: #613045;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-padding: 6px 14px;
+    -fx-alignment: center;
+}
+/* ============================================================
+   18. AVAILABILITY SWITCH (CheckBox styled as a toggle)
+   ============================================================ */
+
+.availability-switch {
+    -fx-cursor: hand;
+}
+.availability-switch:focused {
+    -fx-background-color: transparent;
+}
+.availability-switch .box {
+    -fx-background-color: #e3c2cb;
+    -fx-background-radius: 20px;
+    -fx-border-color: transparent;
+    -fx-border-width: 0;
+    -fx-padding: 4px 24px 4px 4px;   /* OFF: knob left */
+}
+.availability-switch:selected .box {
+    -fx-background-color: #7a1a2f;
+    -fx-padding: 4px 4px 4px 24px;   /* ON: knob right */
+}
+.availability-switch .mark {
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 100px;
+    -fx-padding: 6px;
+}
+.availability-switch:selected .mark {
+    -fx-shape: null;
+    -fx-background-color: #ffffff;
+}
+/* ============================================================
+   19. APPOINTMENTS LIST VIEW (tabs, sort, list rows, empty
+       state, view switcher)
+   ============================================================ */
+
+
+
+.appt-tab {
+    -fx-background-color: transparent;
+    -fx-background-radius: 50px;
+    -fx-padding: 8px 16px;
+    -fx-cursor: hand;
+    -fx-border-color: transparent;
+}
+.appt-tab:hover {
+    -fx-background-color: #fdf0f4;
+}
+.appt-tab-active {
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 50px;
+    -fx-padding: 8px 16px;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(183,19,91,0.10), 8, 0, 0, 2);
+}
+
+.appt-tab-label {
+    -fx-font-family: Arial;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #613045;
+}
+
+.appt-tab-count {
+    -fx-font-family: Arial;
+    -fx-font-size: 11px;
+    -fx-text-fill: #b9a5ab;
+}
+
+.empty-state {
+    -fx-background-color: #fffafa;
+    -fx-border-color: #f0d3da;
+    -fx-border-style: dashed;
+    -fx-border-width: 2px;
+    -fx-background-radius: 20px;
+    -fx-border-radius: 20px;
+    -fx-padding: 45px;
+}
+
+.empty-state-title {
+    -fx-font-family: Arial;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #170b23;
+}
+
+.empty-state-sub {
+    -fx-font-family: Arial;
+    -fx-font-size: 12px;
+    -fx-text-fill: #855065;
+}
+
+/* ============================================================
+   20. LIST ROW SPACING + COMPACT TABS + TAB SCROLL
+   ============================================================ */
+
+/* Appointment list rows (list view + pick-a-day panel)
+   — increases the spacing between patient rows */
+.day-appt-row {
+    -fx-padding: 16px 8px;
+    -fx-border-color: #f7e2e7;
+    -fx-border-width: 0 0 1px 0;
+}
+
+/* Compact tabs so all 9 names fit on one row
+   (overrides the wider padding/font from section 19) */
+.appt-tab {
+    -fx-padding: 7px 13px;
+}
+.appt-tab-active {
+    -fx-padding: 7px 13px;
+}
+.appt-tab-label {
+    -fx-font-size: 12px;
+}
+
+/* Horizontal scroll wrapper for the tab row —
+   guarantees full tab names at any window width */
+.tabs-scroll {
+    -fx-background-color: transparent;
+    -fx-background-insets: 0;
+    -fx-padding: 0;
+    -fx-border-color: transparent;
+}
+.tabs-scroll > .viewport {
+    -fx-background-color: transparent;
+}
+.tabs-scroll .scroll-bar:horizontal {
+    -fx-background-color: transparent;
+    -fx-pref-height: 6px;
+    -fx-padding: 2px;
+}
+.tabs-scroll .scroll-bar:horizontal .thumb {
+    -fx-background-color: #d7a1b1;
+    -fx-background-radius: 3px;
+}
+.tabs-scroll .scroll-bar:horizontal .increment-button,
+.tabs-scroll .scroll-bar:horizontal .decrement-button {
+    -fx-opacity: 0;
+    -fx-pref-width: 0;
+}
+
+/* Verification - rejected variant (doctor gate screen) */
+.verification-icon-rejected {
+    -fx-background-color: #fdecee;
+    -fx-background-radius: 50%;
+}
+.verification-icon-text-rejected {
+    -fx-font-family: Georgia;
+    -fx-font-size: 32px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #d32f2f;
+}
+
+/* ============================================================
+   21. VERIFIED DOCUMENTS (Doctor Profile)
+   ============================================================ */
+
+.document-entry {
+    -fx-background-color: #FFF8FA;
+    -fx-background-radius: 14px;
+    -fx-border-color: #F3C2CD;
+    -fx-border-radius: 14px;
+    -fx-border-width: 1px;
+}
+
+.document-entry-title {
+    -fx-font-family: Arial;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #3D1F26;
+}
+
+
+/* ============================================================
+   END OF FILE - HerHealth Doctor Theme v2.0
+   Total Classes: 100+ | Inline Styles Required: ZERO
+   ============================================================ */
